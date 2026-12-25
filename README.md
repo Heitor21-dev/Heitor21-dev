@@ -1,5 +1,4 @@
-
-# Olá! 👋 Eu sou o Heitor Gonçalves.
+# Muito prazer! 👋 Eu sou o Heitor Gonçalves.
 
 🚀 **Estudante de Análise e Desenvolvimento de Sistemas**  
 🇧🇷 Brasil
@@ -72,7 +71,6 @@ Jogo web com temática espacial, desenvolvido como projeto prático para explora
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
@@ -81,8 +79,8 @@ Jogo web com temática espacial, desenvolvido como projeto prático para explora
 ## 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Heitor21-dev&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heitor21-dev&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Heitor21-dev&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Heitor21-dev&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
